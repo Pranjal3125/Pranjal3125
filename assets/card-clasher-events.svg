@@ -1,45 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190" role="img" aria-label="Clasher Events Project Card">
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="206" viewBox="0 0 580 206" role="img" aria-label="Clasher Events Project Card">
   <defs>
     <linearGradient id="bg_card_clasher_events" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="0%" stop-color="#090E1B"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <linearGradient id="acc_card_clasher_events" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#A855F7"/>
       <stop offset="100%" stop-color="#EC4899"/>
     </linearGradient>
-    <radialGradient id="glow_card_clasher_events" cx="88%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.16"/>
+    <radialGradient id="glow_card_clasher_events" cx="86%" cy="22%" r="54%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="clip_card_clasher_events">
-      <rect x="1.5" y="1.5" width="577" height="187" rx="16"/>
+      <rect x="1.5" y="1.5" width="577" height="203" rx="16"/>
     </clipPath>
+    <style>
+      @keyframes ceSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }.ce-ring { animation: ceSpin 10s linear infinite; }
+    </style>
   </defs>
 
   <g clip-path="url(#clip_card_clasher_events)">
-    <rect x="1.5" y="1.5" width="577" height="187" rx="16" fill="url(#bg_card_clasher_events)"/>
-    <rect x="1.5" y="1.5" width="577" height="187" fill="url(#glow_card_clasher_events)"/>
+    <rect x="1.5" y="1.5" width="577" height="203" rx="16" fill="url(#bg_card_clasher_events)"/>
+    <rect x="1.5" y="1.5" width="577" height="203" fill="url(#glow_card_clasher_events)"/>
     <rect x="1.5" y="1.5" width="577" height="3.5" fill="url(#acc_card_clasher_events)"/>
   </g>
-  <rect x="1.5" y="1.5" width="577" height="187" rx="16" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="577" height="203" rx="16" fill="none" stroke="#1E293B" stroke-width="1.5"/>
 
-  <!-- Top Metadata Row -->
-  <g transform="translate(28, 22)">
-    <rect width="153" height="24" rx="12" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.4" stroke-width="1"/>
-    <text x="76.6" y="15.8" text-anchor="middle" fill="#A855F7" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">GAME ENGINE · PVP</text>
+  <!-- Category Pill -->
+  <g transform="translate(26, 22)">
+    <rect width="148" height="24" rx="12" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="73.9" y="15.8" text-anchor="middle" fill="#A855F7" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.5">GAME ENGINE · PVP</text>
   </g>
 
-  <g transform="translate(552, 34)">
-    <circle cx="-40.8" cy="-4" r="4.5" fill="#F59E0B"/>
-    <text x="0" y="0" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Java</text>
-  </g>
+  <!-- Custom Animated Micro-Widget -->
+  <g transform="translate(530, 44)"><circle class="ce-ring" cx="0" cy="0" r="20" fill="none" stroke="#A855F7" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="8 6"/><circle cx="0" cy="0" r="10" fill="#A855F7" fill-opacity="0.16" stroke="#EC4899" stroke-width="1.4"/><line x1="-15" y1="0" x2="-6" y2="0" stroke="#F472B6" stroke-width="1.5"/><line x1="6" y1="0" x2="15" y2="0" stroke="#F472B6" stroke-width="1.5"/><line x1="0" y1="-15" x2="0" y2="-6" stroke="#F472B6" stroke-width="1.5"/><line x1="0" y1="6" x2="0" y2="15" stroke="#F472B6" stroke-width="1.5"/><circle cx="0" cy="0" r="2.5" fill="#F8FAFC"/></g>
 
   <!-- Title & Description -->
-  <text x="28" y="76" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Clasher Events</text>
-  <text x="28" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Modular PvP tournament engine: Battle Royale, 1v1 Duels,</text>
-  <text x="28" y="123" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Team Wars, custom kits, arena resets &amp; crash recovery.</text>
+  <text x="26" y="82" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">Clasher Events</text>
+  <text x="26" y="110" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Modular PvP tournament engine: Battle Royale, 1v1 Duels,</text>
+  <text x="26" y="131" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Team Wars, custom kits, arena resets &amp; crash recovery.</text>
 
-  <!-- Tech Pills -->
-  <g transform="translate(28, 142)"><rect width="78" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="39.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Java 25</text></g><g transform="translate(114, 142)"><rect width="94" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="47.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Paper API</text></g><g transform="translate(216, 142)"><rect width="94" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="47.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">WorldEdit</text></g><g transform="translate(318, 142)"><rect width="102" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="51.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">WorldGuard</text></g>
+  <!-- Bottom Row: Tech Pills + Language Indicator -->
+  <g transform="translate(26, 158)"><rect width="75" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="37.3" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">Java 25</text></g><g transform="translate(109, 158)"><rect width="90" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="45.1" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">Paper API</text></g><g transform="translate(207, 158)"><rect width="90" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="45.1" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">WorldEdit</text></g><g transform="translate(305, 158)"><rect width="98" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="49.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">WorldGuard</text></g>
+  <g transform="translate(554, 174)">
+    <circle cx="-39.2" cy="-4" r="4" fill="#F59E0B"/>
+    <text x="0" y="0" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600">Java</text>
+  </g>
 </svg>

@@ -1,45 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190" role="img" aria-label="Bus Driver Panel &amp; FI Intelligence Project Card">
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="206" viewBox="0 0 580 206" role="img" aria-label="Bus Driver Panel &amp; FI Intelligence Project Card">
   <defs>
     <linearGradient id="bg_card_mobile_bi" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="0%" stop-color="#090E1B"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <linearGradient id="acc_card_mobile_bi" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#7F52FF"/>
       <stop offset="100%" stop-color="#38BDF8"/>
     </linearGradient>
-    <radialGradient id="glow_card_mobile_bi" cx="88%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#7F52FF" stop-opacity="0.16"/>
+    <radialGradient id="glow_card_mobile_bi" cx="86%" cy="22%" r="54%">
+      <stop offset="0%" stop-color="#7F52FF" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#7F52FF" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="clip_card_mobile_bi">
-      <rect x="1.5" y="1.5" width="577" height="187" rx="16"/>
+      <rect x="1.5" y="1.5" width="577" height="203" rx="16"/>
     </clipPath>
+    <style>
+      @keyframes gpsRot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }@keyframes gpsBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }.gps-sweep { animation: gpsRot 3.6s linear infinite; }.gps-blip { animation: gpsBlink 1.8s ease-in-out infinite; }
+    </style>
   </defs>
 
   <g clip-path="url(#clip_card_mobile_bi)">
-    <rect x="1.5" y="1.5" width="577" height="187" rx="16" fill="url(#bg_card_mobile_bi)"/>
-    <rect x="1.5" y="1.5" width="577" height="187" fill="url(#glow_card_mobile_bi)"/>
+    <rect x="1.5" y="1.5" width="577" height="203" rx="16" fill="url(#bg_card_mobile_bi)"/>
+    <rect x="1.5" y="1.5" width="577" height="203" fill="url(#glow_card_mobile_bi)"/>
     <rect x="1.5" y="1.5" width="577" height="3.5" fill="url(#acc_card_mobile_bi)"/>
   </g>
-  <rect x="1.5" y="1.5" width="577" height="187" rx="16" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="577" height="203" rx="16" fill="none" stroke="#1E293B" stroke-width="1.5"/>
 
-  <!-- Top Metadata Row -->
-  <g transform="translate(28, 22)">
-    <rect width="176" height="24" rx="12" fill="#7F52FF" fill-opacity="0.12" stroke="#7F52FF" stroke-opacity="0.4" stroke-width="1"/>
-    <text x="88.0" y="15.8" text-anchor="middle" fill="#7F52FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">ANDROID · AUTOMATION</text>
+  <!-- Category Pill -->
+  <g transform="translate(26, 22)">
+    <rect width="170" height="24" rx="12" fill="#7F52FF" fill-opacity="0.12" stroke="#7F52FF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="85.0" y="15.8" text-anchor="middle" fill="#7F52FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.5">ANDROID · AUTOMATION</text>
   </g>
 
-  <g transform="translate(552, 34)">
-    <circle cx="-120.0" cy="-4" r="4.5" fill="#A855F7"/>
-    <text x="0" y="0" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Kotlin / Python</text>
-  </g>
+  <!-- Custom Animated Micro-Widget -->
+  <g transform="translate(530, 44)"><circle cx="0" cy="0" r="20" fill="#0B1120" stroke="#334155" stroke-width="1.2"/><circle cx="0" cy="0" r="11" fill="none" stroke="#7F52FF" stroke-opacity="0.45" stroke-width="1"/><path class="gps-sweep" d="M 0 0 L 0 -19 A 19 19 0 0 1 16 -10 Z" fill="#38BDF8" fill-opacity="0.35"/><circle cx="0" cy="0" r="3.5" fill="#38BDF8"/><circle class="gps-blip" cx="9" cy="-6" r="2.8" fill="#A855F7"/></g>
 
   <!-- Title & Description -->
-  <text x="28" y="76" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Bus Driver Panel &amp; FI Intelligence</text>
-  <text x="28" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Live GPS transit Android app (Compose + AWS) &amp; private</text>
-  <text x="28" y="123" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">WhatsApp BI reporting automation engine (Python + WSGI).</text>
+  <text x="26" y="82" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">Bus Driver Panel &amp; FI Intelligence</text>
+  <text x="26" y="110" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Live GPS transit Android app (Compose + AWS) &amp; private</text>
+  <text x="26" y="131" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">WhatsApp BI reporting automation engine (Python + WSGI).</text>
 
-  <!-- Tech Pills -->
-  <g transform="translate(28, 142)"><rect width="70" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="35.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Kotlin</text></g><g transform="translate(106, 142)"><rect width="142" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="71.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Jetpack Compose</text></g><g transform="translate(256, 142)"><rect width="62" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="31.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">AWS</text></g><g transform="translate(326, 142)"><rect width="70" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="35.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Python</text></g>
+  <!-- Bottom Row: Tech Pills + Language Indicator -->
+  <g transform="translate(26, 158)"><rect width="67" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="33.4" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">Kotlin</text></g><g transform="translate(101, 158)"><rect width="75" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="37.3" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">Compose</text></g><g transform="translate(183, 158)"><rect width="60" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="30.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">AWS</text></g><g transform="translate(251, 158)"><rect width="67" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="33.4" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">Python</text></g>
+  <g transform="translate(554, 174)">
+    <circle cx="-114.0" cy="-4" r="4" fill="#A855F7"/>
+    <text x="0" y="0" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600">Kotlin / Python</text>
+  </g>
 </svg>

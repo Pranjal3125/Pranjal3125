@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296" role="img" aria-label="Pranjal Singh 30-Day Contribution Velocity Graph">
+  <defs>
+    <linearGradient id="velBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0D1424"/>
+    </linearGradient>
+    <linearGradient id="velLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="velArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#A855F7" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="velScan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="velChartClip">
+      <rect x="68" y="76" width="1084" height="174"/>
+    </clipPath>
+    <style>
+      @keyframes peakRipple {
+        0% { transform: scale(0.5); opacity: 0.95; }
+        100% { transform: scale(2.1); opacity: 0; }
+      }
+      @keyframes radarGlide {
+        0% { transform: translateX(-140px); }
+        100% { transform: translateX(1160px); }
+      }
+      .peak-halo { transform-origin: 703.4px 90.3px; animation: peakRipple 2.4s ease-out infinite; }
+      .radar-sweep { animation: radarGlide 7.5s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="292" rx="18" fill="url(#velBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Header Row -->
+  <text x="34" y="38" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">COMMIT VELOCITY WAVE // LAST 30 DAYS (REAL GRAPHQL)</text>
+
+  <!-- HUD Pills Top Right -->
+  <g transform="translate(806, 18)">
+    <rect width="112" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="56" y="17" text-anchor="middle" fill="#7DD3FC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">506 YEARLY</text>
+  </g>
+  <g transform="translate(928, 18)">
+    <rect width="118" height="26" rx="13" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.5"/>
+    <text x="59" y="17" text-anchor="middle" fill="#DDD6FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">146 PEAK DAY</text>
+  </g>
+  <g transform="translate(1056, 18)">
+    <rect width="108" height="26" rx="13" fill="#0F172A" stroke="#10B981" stroke-opacity="0.5"/>
+    <text x="54" y="17" text-anchor="middle" fill="#A7F3D0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">11 REPOS</text>
+  </g>
+
+  <!-- Gridlines -->
+  <line x1="68" y1="246.0" x2="1152" y2="246.0" stroke="#1E293B" stroke-dasharray="4 4" stroke-width="1"/><text x="56" y="250.0" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">0</text><line x1="68" y1="192.7" x2="1152" y2="192.7" stroke="#1E293B" stroke-dasharray="4 4" stroke-width="1"/><text x="56" y="196.7" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">50</text><line x1="68" y1="139.3" x2="1152" y2="139.3" stroke="#1E293B" stroke-dasharray="4 4" stroke-width="1"/><text x="56" y="143.3" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">100</text><line x1="68" y1="86.0" x2="1152" y2="86.0" stroke="#1E293B" stroke-dasharray="4 4" stroke-width="1"/><text x="56" y="90.0" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">150</text>
+
+  <!-- Animated Radar Sweep Behind Curve -->
+  <g clip-path="url(#velChartClip)">
+    <rect class="radar-sweep" x="68" y="76" width="120" height="174" fill="url(#velScan)"/>
+    <path d="M 68.00 246.00 C 83.70 246.00, 89.68 246.00, 105.38 246.00 C 121.08 246.00, 127.06 246.00, 142.76 246.00 C 158.46 246.00, 164.44 246.00, 180.14 246.00 C 195.84 246.00, 201.82 246.00, 217.52 246.00 C 233.22 246.00, 239.20 238.53, 254.90 238.53 C 270.60 238.53, 276.58 242.80, 292.28 242.80 C 307.98 242.80, 313.96 244.93, 329.66 244.93 C 345.35 244.93, 351.34 210.80, 367.03 210.80 C 382.73 210.80, 388.71 246.00, 404.41 246.00 C 420.11 246.00, 426.09 246.00, 441.79 246.00 C 457.49 246.00, 463.47 244.93, 479.17 244.93 C 494.87 244.93, 500.85 246.00, 516.55 246.00 C 532.25 246.00, 538.23 161.73, 553.93 161.73 C 569.63 161.73, 575.61 235.33, 591.31 235.33 C 607.01 235.33, 612.99 143.60, 628.69 143.60 C 644.39 143.60, 650.37 211.87, 666.07 211.87 C 681.77 211.87, 687.75 90.27, 703.45 90.27 C 719.15 90.27, 725.13 243.87, 740.83 243.87 C 756.53 243.87, 762.51 230.00, 778.21 230.00 C 793.91 230.00, 799.89 226.80, 815.59 226.80 C 831.29 226.80, 837.27 246.00, 852.97 246.00 C 868.66 246.00, 874.65 226.80, 890.34 226.80 C 906.04 226.80, 912.02 246.00, 927.72 246.00 C 943.42 246.00, 949.40 228.93, 965.10 228.93 C 980.80 228.93, 986.78 233.20, 1002.48 233.20 C 1018.18 233.20, 1024.16 238.53, 1039.86 238.53 C 1055.56 238.53, 1061.54 244.93, 1077.24 244.93 C 1092.94 244.93, 1098.92 241.73, 1114.62 241.73 C 1130.32 241.73, 1136.30 240.67, 1152.00 240.67 L 1152.00 246.00 L 68.00 246.00 Z" fill="url(#velArea)"/>
+    <path d="M 68.00 246.00 C 83.70 246.00, 89.68 246.00, 105.38 246.00 C 121.08 246.00, 127.06 246.00, 142.76 246.00 C 158.46 246.00, 164.44 246.00, 180.14 246.00 C 195.84 246.00, 201.82 246.00, 217.52 246.00 C 233.22 246.00, 239.20 238.53, 254.90 238.53 C 270.60 238.53, 276.58 242.80, 292.28 242.80 C 307.98 242.80, 313.96 244.93, 329.66 244.93 C 345.35 244.93, 351.34 210.80, 367.03 210.80 C 382.73 210.80, 388.71 246.00, 404.41 246.00 C 420.11 246.00, 426.09 246.00, 441.79 246.00 C 457.49 246.00, 463.47 244.93, 479.17 244.93 C 494.87 244.93, 500.85 246.00, 516.55 246.00 C 532.25 246.00, 538.23 161.73, 553.93 161.73 C 569.63 161.73, 575.61 235.33, 591.31 235.33 C 607.01 235.33, 612.99 143.60, 628.69 143.60 C 644.39 143.60, 650.37 211.87, 666.07 211.87 C 681.77 211.87, 687.75 90.27, 703.45 90.27 C 719.15 90.27, 725.13 243.87, 740.83 243.87 C 756.53 243.87, 762.51 230.00, 778.21 230.00 C 793.91 230.00, 799.89 226.80, 815.59 226.80 C 831.29 226.80, 837.27 246.00, 852.97 246.00 C 868.66 246.00, 874.65 226.80, 890.34 226.80 C 906.04 226.80, 912.02 246.00, 927.72 246.00 C 943.42 246.00, 949.40 228.93, 965.10 228.93 C 980.80 228.93, 986.78 233.20, 1002.48 233.20 C 1018.18 233.20, 1024.16 238.53, 1039.86 238.53 C 1055.56 238.53, 1061.54 244.93, 1077.24 244.93 C 1092.94 244.93, 1098.92 241.73, 1114.62 241.73 C 1130.32 241.73, 1136.30 240.67, 1152.00 240.67" fill="none" stroke="url(#velLine)" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <circle cx="367.0" cy="210.8" r="3.2" fill="#0B1120" stroke="#38BDF8" stroke-width="1.8"/><circle cx="553.9" cy="161.7" r="3.2" fill="#0B1120" stroke="#38BDF8" stroke-width="1.8"/><circle cx="628.7" cy="143.6" r="3.2" fill="#0B1120" stroke="#38BDF8" stroke-width="1.8"/><circle cx="666.1" cy="211.9" r="3.2" fill="#0B1120" stroke="#38BDF8" stroke-width="1.8"/><circle cx="703.4" cy="90.3" r="3.2" fill="#0B1120" stroke="#38BDF8" stroke-width="1.8"/><circle cx="778.2" cy="230.0" r="3.2" fill="#0B1120" stroke="#38BDF8" stroke-width="1.8"/><circle cx="815.6" cy="226.8" r="3.2" fill="#0B1120" stroke="#38BDF8" stroke-width="1.8"/><circle cx="890.3" cy="226.8" r="3.2" fill="#0B1120" stroke="#38BDF8" stroke-width="1.8"/><circle cx="965.1" cy="228.9" r="3.2" fill="#0B1120" stroke="#38BDF8" stroke-width="1.8"/>
+
+  <!-- Peak Beacon & Callout -->
+  <circle class="peak-halo" cx="703.4" cy="90.3" r="11" fill="none" stroke="#A855F7" stroke-width="2"/>
+  <circle cx="703.4" cy="90.3" r="5.5" fill="#F8FAFC" stroke="#A855F7" stroke-width="2.5"/>
+
+  <g transform="translate(721.4, 84.3)">
+    <rect width="230" height="28" rx="8" fill="#111827" fill-opacity="0.95" stroke="#A855F7" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="115" y="18" text-anchor="middle" fill="#E9D5FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">PEAK: 146 COMMITS · NOV 19</text>
+  </g>
+
+  <!-- X-Axis Dates -->
+  <text x="68.0" y="272" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Nov 02</text><text x="292.3" y="272" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Nov 08</text><text x="516.6" y="272" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Nov 14</text><text x="703.4" y="272" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Nov 19</text><text x="927.7" y="272" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Nov 25</text><text x="1152.0" y="272" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Dec 01</text>
+</svg>

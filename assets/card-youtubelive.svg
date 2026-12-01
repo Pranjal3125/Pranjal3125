@@ -1,45 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190" role="img" aria-label="YouTubeLive Project Card">
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="206" viewBox="0 0 580 206" role="img" aria-label="YouTubeLive Project Card">
   <defs>
     <linearGradient id="bg_card_youtubelive" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="0%" stop-color="#090E1B"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <linearGradient id="acc_card_youtubelive" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#EF4444"/>
       <stop offset="100%" stop-color="#F59E0B"/>
     </linearGradient>
-    <radialGradient id="glow_card_youtubelive" cx="88%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.16"/>
+    <radialGradient id="glow_card_youtubelive" cx="86%" cy="22%" r="54%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="clip_card_youtubelive">
-      <rect x="1.5" y="1.5" width="577" height="187" rx="16"/>
+      <rect x="1.5" y="1.5" width="577" height="203" rx="16"/>
     </clipPath>
+    <style>
+      @keyframes ytRipple { 0% { transform: scale(0.45); opacity: 0.95; } 100% { transform: scale(1.35); opacity: 0; } }.yt-ring1 { transform-origin: 472px 42px; animation: ytRipple 2.2s ease-out infinite; }.yt-ring2 { transform-origin: 472px 42px; animation: ytRipple 2.2s ease-out 1.1s infinite; }
+    </style>
   </defs>
 
   <g clip-path="url(#clip_card_youtubelive)">
-    <rect x="1.5" y="1.5" width="577" height="187" rx="16" fill="url(#bg_card_youtubelive)"/>
-    <rect x="1.5" y="1.5" width="577" height="187" fill="url(#glow_card_youtubelive)"/>
+    <rect x="1.5" y="1.5" width="577" height="203" rx="16" fill="url(#bg_card_youtubelive)"/>
+    <rect x="1.5" y="1.5" width="577" height="203" fill="url(#glow_card_youtubelive)"/>
     <rect x="1.5" y="1.5" width="577" height="3.5" fill="url(#acc_card_youtubelive)"/>
   </g>
-  <rect x="1.5" y="1.5" width="577" height="187" rx="16" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="577" height="203" rx="16" fill="none" stroke="#1E293B" stroke-width="1.5"/>
 
-  <!-- Top Metadata Row -->
-  <g transform="translate(28, 22)">
-    <rect width="191" height="24" rx="12" fill="#EF4444" fill-opacity="0.12" stroke="#EF4444" stroke-opacity="0.4" stroke-width="1"/>
-    <text x="95.6" y="15.8" text-anchor="middle" fill="#EF4444" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">MINECRAFT · PAPER 26.X</text>
+  <!-- Category Pill -->
+  <g transform="translate(26, 22)">
+    <rect width="185" height="24" rx="12" fill="#EF4444" fill-opacity="0.12" stroke="#EF4444" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="92.4" y="15.8" text-anchor="middle" fill="#EF4444" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.5">MINECRAFT · PAPER 26.X</text>
   </g>
 
-  <g transform="translate(552, 34)">
-    <circle cx="-40.8" cy="-4" r="4.5" fill="#F59E0B"/>
-    <text x="0" y="0" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Java</text>
-  </g>
+  <!-- Custom Animated Micro-Widget -->
+  <rect x="448" y="20" width="108" height="44" rx="10" fill="#0B1120" stroke="#7F1D1D" stroke-opacity="0.7"/><circle class="yt-ring1" cx="472" cy="42" r="12" fill="none" stroke="#EF4444" stroke-width="1.6"/><circle class="yt-ring2" cx="472" cy="42" r="12" fill="none" stroke="#EF4444" stroke-width="1.4"/><circle cx="472" cy="42" r="4.5" fill="#EF4444"/><text x="492" y="46" fill="#FCA5A5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1">LIVE</text>
 
   <!-- Title & Description -->
-  <text x="28" y="76" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">YouTubeLive</text>
-  <text x="28" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Auto YouTube live detection with clickable broadcasts,</text>
-  <text x="28" y="123" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">streamer GUI, LuckPerms &amp; PlaceholderAPI (TAB) hooks.</text>
+  <text x="26" y="82" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">YouTubeLive</text>
+  <text x="26" y="110" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Auto YouTube live detection with clickable broadcasts,</text>
+  <text x="26" y="131" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">streamer GUI, LuckPerms &amp; PlaceholderAPI (TAB) hooks.</text>
 
-  <!-- Tech Pills -->
-  <g transform="translate(28, 142)"><rect width="78" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="39.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Java 25</text></g><g transform="translate(114, 142)"><rect width="94" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="47.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Paper API</text></g><g transform="translate(216, 142)"><rect width="94" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="47.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">LuckPerms</text></g><g transform="translate(318, 142)"><rect width="134" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="67.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">PlaceholderAPI</text></g>
+  <!-- Bottom Row: Tech Pills + Language Indicator -->
+  <g transform="translate(26, 158)"><rect width="75" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="37.3" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">Java 25</text></g><g transform="translate(109, 158)"><rect width="90" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="45.1" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">Paper API</text></g><g transform="translate(207, 158)"><rect width="90" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="45.1" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">LuckPerms</text></g><g transform="translate(305, 158)"><rect width="60" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="30.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">TAB</text></g>
+  <g transform="translate(554, 174)">
+    <circle cx="-39.2" cy="-4" r="4" fill="#F59E0B"/>
+    <text x="0" y="0" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600">Java</text>
+  </g>
 </svg>
