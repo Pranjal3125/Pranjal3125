@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="328" viewBox="0 0 1200 328" role="img" aria-label="Pranjal Singh Cyberpunk Neon Glitch Hero">
+  <defs>
+    <radialGradient id="auraPink" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FF2E97" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#A855F7" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auraCyan" cx="50%" cy="42%" r="36%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gridRay" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#A855F7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF2E97"/>
+    </linearGradient>
+    <linearGradient id="specGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF2E97"/>
+    </linearGradient>
+    <linearGradient id="laserLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#00F0FF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#FF2E97" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF2E97" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridFade">
+      <radialGradient id="fadeMaskGrad" cx="50%" cy="62%" r="50%">
+        <stop offset="0%" stop-color="white" stop-opacity="1"/>
+        <stop offset="75%" stop-color="white" stop-opacity="0.5"/>
+        <stop offset="100%" stop-color="black" stop-opacity="0"/>
+      </radialGradient>
+      <rect width="1200" height="328" fill="url(#fadeMaskGrad)"/>
+    </mask>
+    <style>
+      @keyframes glitchCyan {
+        0%, 84%, 100% { transform: translate(0px, 0px); opacity: 0.45; }
+        86% { transform: translate(-5px, -1.5px); opacity: 0.95; }
+        88% { transform: translate(3px, 1px); opacity: 0.85; }
+        90% { transform: translate(-3px, 0px); opacity: 0.9; }
+        92% { transform: translate(0px, 0px); opacity: 0.45; }
+      }
+      @keyframes glitchPink {
+        0%, 84%, 100% { transform: translate(0px, 0px); opacity: 0.45; }
+        86% { transform: translate(5px, 1.5px); opacity: 0.95; }
+        88% { transform: translate(-4px, -1px); opacity: 0.85; }
+        90% { transform: translate(4px, 0.5px); opacity: 0.9; }
+        92% { transform: translate(0px, 0px); opacity: 0.45; }
+      }
+      @keyframes spinFast { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      .gl-c { animation: glitchCyan 4.2s steps(2, end) infinite; }
+      .gl-p { animation: glitchPink 4.2s steps(2, end) infinite; }
+      .hud-r1 { transform-origin: 600px 58px; animation: spinFast 20s linear infinite; }
+      .hud-r2 { transform-origin: 600px 58px; animation: spinRev 14s linear infinite; }
+      .live-d { animation: pulseDot 1.6s ease-in-out infinite; }
+      @keyframes eqC0 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-0 { transform-origin: 337.5px 304.0px; animation: eqC0 1.05s ease-in-out -0.00s infinite; }@keyframes eqC1 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-1 { transform-origin: 352.5px 304.0px; animation: eqC1 1.21s ease-in-out -0.11s infinite; }@keyframes eqC2 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-2 { transform-origin: 367.5px 304.0px; animation: eqC2 1.37s ease-in-out -0.22s infinite; }@keyframes eqC3 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-3 { transform-origin: 382.5px 304.0px; animation: eqC3 1.53s ease-in-out -0.33s infinite; }@keyframes eqC4 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-4 { transform-origin: 397.5px 304.0px; animation: eqC4 1.69s ease-in-out -0.44s infinite; }@keyframes eqC5 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-5 { transform-origin: 412.5px 304.0px; animation: eqC5 1.85s ease-in-out -0.55s infinite; }@keyframes eqC6 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-6 { transform-origin: 427.5px 304.0px; animation: eqC6 2.01s ease-in-out -0.66s infinite; }@keyframes eqC7 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-7 { transform-origin: 442.5px 304.0px; animation: eqC7 1.05s ease-in-out -0.77s infinite; }@keyframes eqC8 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-8 { transform-origin: 457.5px 304.0px; animation: eqC8 1.21s ease-in-out -0.88s infinite; }@keyframes eqC9 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-9 { transform-origin: 472.5px 304.0px; animation: eqC9 1.37s ease-in-out -0.99s infinite; }@keyframes eqC10 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-10 { transform-origin: 487.5px 304.0px; animation: eqC10 1.53s ease-in-out -1.10s infinite; }@keyframes eqC11 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-11 { transform-origin: 502.5px 304.0px; animation: eqC11 1.69s ease-in-out -1.21s infinite; }@keyframes eqC12 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-12 { transform-origin: 517.5px 304.0px; animation: eqC12 1.85s ease-in-out -1.32s infinite; }@keyframes eqC13 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-13 { transform-origin: 532.5px 304.0px; animation: eqC13 2.01s ease-in-out -1.43s infinite; }@keyframes eqC14 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-14 { transform-origin: 547.5px 304.0px; animation: eqC14 1.05s ease-in-out -1.54s infinite; }@keyframes eqC15 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-15 { transform-origin: 562.5px 304.0px; animation: eqC15 1.21s ease-in-out -1.65s infinite; }@keyframes eqC16 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-16 { transform-origin: 577.5px 304.0px; animation: eqC16 1.37s ease-in-out -1.76s infinite; }@keyframes eqC17 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-17 { transform-origin: 592.5px 304.0px; animation: eqC17 1.53s ease-in-out -1.87s infinite; }@keyframes eqC18 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-18 { transform-origin: 607.5px 304.0px; animation: eqC18 1.69s ease-in-out -1.98s infinite; }@keyframes eqC19 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-19 { transform-origin: 622.5px 304.0px; animation: eqC19 1.85s ease-in-out -2.09s infinite; }@keyframes eqC20 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-20 { transform-origin: 637.5px 304.0px; animation: eqC20 2.01s ease-in-out -2.20s infinite; }@keyframes eqC21 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-21 { transform-origin: 652.5px 304.0px; animation: eqC21 1.05s ease-in-out -2.31s infinite; }@keyframes eqC22 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-22 { transform-origin: 667.5px 304.0px; animation: eqC22 1.21s ease-in-out -2.42s infinite; }@keyframes eqC23 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-23 { transform-origin: 682.5px 304.0px; animation: eqC23 1.37s ease-in-out -2.53s infinite; }@keyframes eqC24 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-24 { transform-origin: 697.5px 304.0px; animation: eqC24 1.53s ease-in-out -2.64s infinite; }@keyframes eqC25 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-25 { transform-origin: 712.5px 304.0px; animation: eqC25 1.69s ease-in-out -2.75s infinite; }@keyframes eqC26 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-26 { transform-origin: 727.5px 304.0px; animation: eqC26 1.85s ease-in-out -2.86s infinite; }@keyframes eqC27 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-27 { transform-origin: 742.5px 304.0px; animation: eqC27 2.01s ease-in-out -2.97s infinite; }@keyframes eqC28 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-28 { transform-origin: 757.5px 304.0px; animation: eqC28 1.05s ease-in-out -3.08s infinite; }@keyframes eqC29 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-29 { transform-origin: 772.5px 304.0px; animation: eqC29 1.21s ease-in-out -3.19s infinite; }@keyframes eqC30 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-30 { transform-origin: 787.5px 304.0px; animation: eqC30 1.37s ease-in-out -3.30s infinite; }@keyframes eqC31 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-31 { transform-origin: 802.5px 304.0px; animation: eqC31 1.53s ease-in-out -3.41s infinite; }@keyframes eqC32 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-32 { transform-origin: 817.5px 304.0px; animation: eqC32 1.69s ease-in-out -3.52s infinite; }@keyframes eqC33 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-33 { transform-origin: 832.5px 304.0px; animation: eqC33 1.85s ease-in-out -3.63s infinite; }@keyframes eqC34 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-34 { transform-origin: 847.5px 304.0px; animation: eqC34 2.01s ease-in-out -3.74s infinite; }@keyframes eqC35 { 0%, 100% { transform: scaleY(0.24); } 50% { transform: scaleY(1); } }.eqc-35 { transform-origin: 862.5px 304.0px; animation: eqC35 1.05s ease-in-out -3.85s infinite; }
+    </style>
+  </defs>
+
+  <!-- 100% Borderless Transparent Cyberpunk Atmosphere -->
+  <ellipse cx="600" cy="158" rx="560" ry="155" fill="url(#auraPink)"/>
+  <ellipse cx="600" cy="138" rx="340" ry="120" fill="url(#auraCyan)"/>
+
+  <!-- 3D Perspective Synthwave Wireframe Horizon (Faded to Transparency) -->
+  <g mask="url(#gridFade)">
+    <line x1="600.0" y1="156.0" x2="-390.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="-280.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="-170.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="-60.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="50.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="160.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="270.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="380.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="490.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="600.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="710.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="820.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="930.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="1040.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="1150.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="1260.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="1370.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="1480.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="600.0" y1="156.0" x2="1590.0" y2="325" stroke="url(#gridRay)" stroke-width="1"/><line x1="60" y1="172" x2="1140" y2="172" stroke="#FF2E97" stroke-opacity="0.12" stroke-width="1"/><line x1="60" y1="188" x2="1140" y2="188" stroke="#FF2E97" stroke-opacity="0.15" stroke-width="1"/><line x1="60" y1="208" x2="1140" y2="208" stroke="#FF2E97" stroke-opacity="0.18" stroke-width="1"/><line x1="60" y1="234" x2="1140" y2="234" stroke="#FF2E97" stroke-opacity="0.23" stroke-width="1"/><line x1="60" y1="268" x2="1140" y2="268" stroke="#FF2E97" stroke-opacity="0.28" stroke-width="1"/><line x1="60" y1="310" x2="1140" y2="310" stroke="#FF2E97" stroke-opacity="0.35" stroke-width="1"/>
+  </g>
+
+  <!-- Floating Cyberpunk <P> Holographic Crest -->
+  <circle class="hud-r1" cx="600" cy="58" r="46" fill="none" stroke="#00F0FF" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="10 7"/>
+  <circle class="hud-r2" cx="600" cy="58" r="36" fill="none" stroke="#FF2E97" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="5 6"/>
+  <polygon points="600,24 630,41 630,75 600,92 570,75 570,41" fill="#090D18" fill-opacity="0.88" stroke="url(#crestGrad)" stroke-width="2.2"/>
+  <text x="600" y="66" text-anchor="middle" fill="url(#crestGrad)" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="800">&lt;P&gt;</text>
+
+  <!-- Floating Corner Cyber Telemetry Micro-Labels -->
+  <g transform="translate(80, 42)">
+    <circle class="live-d" cx="6" cy="5" r="4" fill="#00F0FF"/>
+    <text x="18" y="9" fill="#67E8F9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">SYS.ONLINE // PRANJAL3125</text>
+  </g>
+  <text x="1120" y="51" text-anchor="end" fill="#F472B6" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">CYBERPUNK EDITION // V3.0</text>
+
+  <!-- RGB Chromatic Aberration Glitch Display Title -->
+  <text class="gl-c" x="597" y="176" text-anchor="middle" fill="#00F0FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="8">PRANJAL SINGH</text>
+  <text class="gl-p" x="603" y="176" text-anchor="middle" fill="#FF2E97" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="8">PRANJAL SINGH</text>
+  <text x="600" y="176" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="8">PRANJAL SINGH</text>
+
+  <!-- Glowing Neon Horizon Laser -->
+  <rect x="130" y="196" width="940" height="2" rx="1" fill="url(#laserLine)"/>
+
+  <!-- Subtitle -->
+  <text x="600" y="226" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="700" letter-spacing="2.4">SYSTEMS ARCHITECT  ·  JAVA 25  ·  PYTHON  ·  TYPESCRIPT  ·  KOTLIN</text>
+
+  <!-- Live 36-Bar Cyberpunk AURA Audio Spectrum Ribbon -->
+  <rect class="eqc-0" x="333.5" y="296.0" width="8.0" height="8" rx="4" fill="url(#specGrad)"/><rect class="eqc-1" x="348.5" y="292.0" width="8.0" height="12" rx="4" fill="url(#specGrad)"/><rect class="eqc-2" x="363.5" y="286.0" width="8.0" height="18" rx="4" fill="url(#specGrad)"/><rect class="eqc-3" x="378.5" y="290.0" width="8.0" height="14" rx="4" fill="url(#specGrad)"/><rect class="eqc-4" x="393.5" y="278.0" width="8.0" height="26" rx="4" fill="url(#specGrad)"/><rect class="eqc-5" x="408.5" y="284.0" width="8.0" height="20" rx="4" fill="url(#specGrad)"/><rect class="eqc-6" x="423.5" y="270.0" width="8.0" height="34" rx="4" fill="url(#specGrad)"/><rect class="eqc-7" x="438.5" y="280.0" width="8.0" height="24" rx="4" fill="url(#specGrad)"/><rect class="eqc-8" x="453.5" y="264.0" width="8.0" height="40" rx="4" fill="url(#specGrad)"/><rect class="eqc-9" x="468.5" y="274.0" width="8.0" height="30" rx="4" fill="url(#specGrad)"/><rect class="eqc-10" x="483.5" y="260.0" width="8.0" height="44" rx="4" fill="url(#specGrad)"/><rect class="eqc-11" x="498.5" y="272.0" width="8.0" height="32" rx="4" fill="url(#specGrad)"/><rect class="eqc-12" x="513.5" y="266.0" width="8.0" height="38" rx="4" fill="url(#specGrad)"/><rect class="eqc-13" x="528.5" y="276.0" width="8.0" height="28" rx="4" fill="url(#specGrad)"/><rect class="eqc-14" x="543.5" y="258.0" width="8.0" height="46" rx="4" fill="url(#specGrad)"/><rect class="eqc-15" x="558.5" y="268.0" width="8.0" height="36" rx="4" fill="url(#specGrad)"/><rect class="eqc-16" x="573.5" y="256.0" width="8.0" height="48" rx="4" fill="url(#specGrad)"/><rect class="eqc-17" x="588.5" y="262.0" width="8.0" height="42" rx="4" fill="url(#specGrad)"/><rect class="eqc-18" x="603.5" y="262.0" width="8.0" height="42" rx="4" fill="url(#specGrad)"/><rect class="eqc-19" x="618.5" y="256.0" width="8.0" height="48" rx="4" fill="url(#specGrad)"/><rect class="eqc-20" x="633.5" y="268.0" width="8.0" height="36" rx="4" fill="url(#specGrad)"/><rect class="eqc-21" x="648.5" y="258.0" width="8.0" height="46" rx="4" fill="url(#specGrad)"/><rect class="eqc-22" x="663.5" y="276.0" width="8.0" height="28" rx="4" fill="url(#specGrad)"/><rect class="eqc-23" x="678.5" y="266.0" width="8.0" height="38" rx="4" fill="url(#specGrad)"/><rect class="eqc-24" x="693.5" y="272.0" width="8.0" height="32" rx="4" fill="url(#specGrad)"/><rect class="eqc-25" x="708.5" y="260.0" width="8.0" height="44" rx="4" fill="url(#specGrad)"/><rect class="eqc-26" x="723.5" y="274.0" width="8.0" height="30" rx="4" fill="url(#specGrad)"/><rect class="eqc-27" x="738.5" y="264.0" width="8.0" height="40" rx="4" fill="url(#specGrad)"/><rect class="eqc-28" x="753.5" y="280.0" width="8.0" height="24" rx="4" fill="url(#specGrad)"/><rect class="eqc-29" x="768.5" y="270.0" width="8.0" height="34" rx="4" fill="url(#specGrad)"/><rect class="eqc-30" x="783.5" y="284.0" width="8.0" height="20" rx="4" fill="url(#specGrad)"/><rect class="eqc-31" x="798.5" y="278.0" width="8.0" height="26" rx="4" fill="url(#specGrad)"/><rect class="eqc-32" x="813.5" y="290.0" width="8.0" height="14" rx="4" fill="url(#specGrad)"/><rect class="eqc-33" x="828.5" y="286.0" width="8.0" height="18" rx="4" fill="url(#specGrad)"/><rect class="eqc-34" x="843.5" y="292.0" width="8.0" height="12" rx="4" fill="url(#specGrad)"/><rect class="eqc-35" x="858.5" y="296.0" width="8.0" height="8" rx="4" fill="url(#specGrad)"/>
+  <rect x="260" y="308" width="680" height="1.4" fill="url(#laserLine)" fill-opacity="0.7"/>
+</svg>

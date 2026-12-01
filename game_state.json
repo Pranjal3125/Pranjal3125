@@ -1,0 +1,21 @@
+{
+  "board": [
+    "",
+    "",
+    "",
+    "",
+    "X",
+    "",
+    "",
+    "",
+    "O"
+  ],
+  "status": "ACTIVE",
+  "visitors_wins": 0,
+  "ai_wins": 0,
+  "draws": 0,
+  "last_event": "\u26a1 @Pranjal3125 played **X** on cell `#5` \u2192 AI countered **O** on `#9`. Your move!",
+  "recent_players": [
+    "Pranjal3125"
+  ]
+}

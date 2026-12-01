@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-label="Pranjal Singh Cyberpunk Neon Wave Footer">
+  <defs>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FF2E97" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E97" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.45"/>
+    </linearGradient>
+    <style>
+      @keyframes wFlow1 { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-50px); } }
+      @keyframes wFlow2 { 0%, 100% { transform: translateX(-40px); } 50% { transform: translateX(25px); } }
+      .fw1 { animation: wFlow1 6.5s ease-in-out infinite; }
+      .fw2 { animation: wFlow2 8.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Pure Transparent Canvas, Dual Flowing Neon Waves -->
+  <path class="fw2" d="M -80 92 Q 160 116 400 90 T 860 94 T 1320 88" fill="none" stroke="url(#fWave2)" stroke-width="2"/>
+  <path class="fw1" d="M -80 86 Q 220 58 460 88 T 940 86 T 1320 88" fill="none" stroke="url(#fWave1)" stroke-width="2.4"/>
+
+  <text x="600" y="34" text-anchor="middle" fill="url(#fWave1)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="4">BUILT DIFFERENT · SHIPPED LIVE</text>
+  <text x="600" y="60" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">&lt;P&gt; PRANJAL SINGH  ·  OPEN FOR COLLABS, BACKENDS &amp; OPEN-SOURCE  ·  @Pranjal3125</text>
+</svg>
