@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="116" viewBox="0 0 1200 116" role="img" aria-label="Pranjal Singh Footer Banner">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080C15"/>
+      <stop offset="50%" stop-color="#0E1526"/>
+      <stop offset="100%" stop-color="#080C15"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.5"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="2" y="2" width="1196" height="112" rx="16"/>
+    </clipPath>
+    <style>
+      @keyframes waveDrift {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-40px); }
+      }
+      .wave { animation: waveDrift 7s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect x="2" y="2" width="1196" height="112" rx="16" fill="url(#footBg)"/>
+    <path class="wave" d="M -40 94 Q 180 72 380 94 T 800 94 T 1260 94 L 1260 124 L -40 124 Z" fill="url(#waveGrad)" fill-opacity="0.22"/>
+    <path class="wave" d="M -40 98 Q 220 112 440 94 T 880 98 T 1260 94" fill="none" stroke="url(#waveGrad)" stroke-width="1.5"/>
+  </g>
+  <rect x="2" y="2" width="1196" height="112" rx="16" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <text x="600" y="48" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="2">LET'S BUILD SOMETHING UNFORGETTABLE</text>
+  <text x="600" y="74" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Open to impactful collaborations, backend systems &amp; open-source  ·  @Pranjal3125</text>
+</svg>

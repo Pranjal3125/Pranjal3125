@@ -1,86 +1,95 @@
 <div align="center">
 
-# Hey, I'm Pranjal Singh 👋
-
-### Student Developer · Java · Kotlin · Python · Backend & Minecraft Systems
-
-Building practical software, automation tools, Android apps, and high-reliability Minecraft Paper plugins.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Pranjal3125-181717?style=for-the-badge&logo=github)](https://github.com/Pranjal3125)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pranjal%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranjal-singh-aba950321/)
-[![Followers](https://img.shields.io/github/followers/Pranjal3125?style=for-the-badge&color=5865F2&logo=github)](https://github.com/Pranjal3125?tab=followers)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 Student developer focused on learning by building real-world systems.
-- ☕ Primary languages: **Java**, **Kotlin**, and **Python**.
-- ⚙️ Interested in **backend systems**, **automation**, **APIs**, and **database-driven applications**.
-- 🎮 Building modular plugins and server infrastructure for **Minecraft Paper** and the **Clasher Network**.
-- 📱 Developing Android applications with **Kotlin** and **Jetpack Compose**.
-- 🌱 Focused on clean architecture, transaction safety, CI workflows, and maintainable code.
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-|---|---|---|
-| 📊 **FI Intelligence** *(Private)* | WhatsApp-based Business Intelligence & reporting automation assistant featuring flexible report parsing, validation, duplicate/correction tracking, schema migrations, authenticated admin dashboard, and a WSGI webhook adapter. | `Python` · `SQLite` · `WhatsApp Cloud API` · `WSGI` · `CI` |
-| 🏙️ **[ClasherCity](https://github.com/Pranjal3125/ClasherCity)** | Dedicated city world plugin with paid building plots, WorldGuard protection, tournaments, player voting, judge scoring, and leaderboards. | `Java 25` · `Paper API` · `SQLite` · `WorldGuard` · `Vault` |
-| 🔨 **[ClasherBid](https://github.com/Pranjal3125/ClasherBid)** | GUI-based single-item auction plugin with Vault economy integration, anti-sniping, persistent state, and crash-safe transaction recovery. | `Java 25` · `Paper API` · `Vault` · `Maven` · `GitHub Actions` |
-| ⚔️ **[Clasher Events](https://github.com/Pranjal3125/clasher-events)** | Modular PvP tournament engine supporting Battle Royale, 1v1 Duels, Team Wars, custom kits, arena resets, and crash recovery. | `Java 25` · `Paper API` · `WorldEdit` · `WorldGuard` |
-| 🚌 **[Real-Time Bus Driver Panel](https://github.com/Pranjal3125/real-time-bus-driver-panel)** | Android driver app for live GPS bus tracking, motion-assisted trip detection, foreground services, and AWS cloud integration. | `Kotlin` · `Jetpack Compose` · `Android` · `AWS` |
-| 🧱 **[Clasher Resource Packs](https://github.com/Pranjal3125/Clasher-ResourcePacks)** | Custom Bedrock resource packs and visual assets for the Clasher Network. | `Minecraft Bedrock` · `Assets` |
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Platforms, Databases & Tools**
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pranjal3125&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Pranjal's GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranjal3125&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
+<a href="https://github.com/Pranjal3125">
+  <img src="./assets/hero-banner.svg" alt="Pranjal Singh — Systems Engineer & Backend Architect" width="100%" />
+</a>
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=Pranjal3125&hide_border=true&theme=transparent" alt="GitHub Streak" />
+<a href="https://github.com/Pranjal3125">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+crash-safe+backend+%26+Minecraft+systems;Crafting+zero-lag+Web+Audio+%26+AI+lighting+UIs;Shipping+Kotlin+%2B+Jetpack+Compose+Android+apps;Automating+real-world+workflows+in+Java+%26+Python" alt="Typing SVG" />
+</a>
+
+<br />
+
+[![GitHub](https://img.shields.io/badge/GitHub-Pranjal3125-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/Pranjal3125)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pranjal%20Singh-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/pranjal-singh-aba950321/)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-0D1117?style=for-the-badge&logo=gmail&logoColor=A855F7)](mailto:pranjalsingh706@gmail.com)
+[![Followers](https://img.shields.io/github/followers/Pranjal3125?style=for-the-badge&color=38BDF8&labelColor=0D1117&logo=github&logoColor=white)](https://github.com/Pranjal3125?tab=followers)
 
 </div>
 
----
+<br />
+
+<div align="center">
+  <img src="./assets/terminal-about.svg" alt="Pranjal Singh Developer Terminal Profile" width="100%" />
+</div>
+
+<br />
+
+## `//` Flagship Projects
 
 <div align="center">
 
-**Thanks for visiting!**  
-Feel free to explore my repositories and follow along as I build and ship new projects.
+<a href="https://github.com/Pranjal3125/aura-music">
+  <img src="./assets/card-aura-music.svg" alt="AURA Music — Zero-lag OLED Music Visualizer" width="49%" />
+</a>
+<a href="https://github.com/Pranjal3125/Web-Panel-Control">
+  <img src="./assets/card-web-panel.svg" alt="Web-Panel-Control — Multi-Host Minecraft Admin Dashboard" width="49%" />
+</a>
 
+<a href="https://github.com/Pranjal3125/YouTubeLive">
+  <img src="./assets/card-youtubelive.svg" alt="YouTubeLive — Paper 26.x Auto Stream Detection Plugin" width="49%" />
+</a>
+<a href="https://github.com/Pranjal3125/clasher-events">
+  <img src="./assets/card-clasher-events.svg" alt="Clasher Events — Modular PvP Tournament Engine" width="49%" />
+</a>
+
+<a href="https://github.com/Pranjal3125/ClasherCity">
+  <img src="./assets/card-clasher-suite.svg" alt="ClasherCity & ClasherBid — Economy & World Suite" width="49%" />
+</a>
+<a href="https://github.com/Pranjal3125/real-time-bus-driver-panel">
+  <img src="./assets/card-mobile-bi.svg" alt="Real-Time Bus Driver Panel & FI Intelligence" width="49%" />
+</a>
+
+<sub>Also explore: <a href="https://github.com/Pranjal3125/ClasherBid"><b>ClasherBid</b></a> (Vault Auction House) · <a href="https://github.com/Pranjal3125/Clasher-ResourcePacks"><b>Clasher ResourcePacks</b></a> (Bedrock Visual Assets)</sub>
+
+</div>
+
+<br />
+
+## `//` Tech Arsenal
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=java,kotlin,py,ts,js,c,html,css&theme=dark" alt="Languages: Java, Kotlin, Python, TypeScript, JavaScript, C, HTML, CSS" />
+</a>
+
+<br />
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=androidstudio,sqlite,postgres,aws,docker,maven,git,githubactions,linux&theme=dark" alt="Platforms & Tools: Android Studio, SQLite, PostgreSQL, AWS, Docker, Maven, Git, GitHub Actions, Linux" />
+</a>
+
+</div>
+
+<br />
+
+## `//` Live Telemetry & Streak
+
+<div align="center">
+
+<img src="./assets/telemetry-card.svg" alt="Pranjal Singh GitHub Engineering Telemetry & Language Composition" width="100%" />
+
+<br /><br />
+
+<img src="https://streak-stats.demolab.com?user=Pranjal3125&background=0D1117&border=1E293B&ring=38BDF8&fire=A855F7&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=1E293B&border_radius=14" alt="Pranjal3125 GitHub Streak" />
+
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer-banner.svg" alt="Let's build something unforgettable — @Pranjal3125" width="100%" />
 </div>

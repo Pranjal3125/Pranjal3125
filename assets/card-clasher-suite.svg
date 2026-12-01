@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190" role="img" aria-label="ClasherCity &amp; ClasherBid Project Card">
+  <defs>
+    <linearGradient id="bg_card_clasher_suite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="acc_card_clasher_suite" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="glow_card_clasher_suite" cx="88%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip_card_clasher_suite">
+      <rect x="1.5" y="1.5" width="577" height="187" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip_card_clasher_suite)">
+    <rect x="1.5" y="1.5" width="577" height="187" rx="16" fill="url(#bg_card_clasher_suite)"/>
+    <rect x="1.5" y="1.5" width="577" height="187" fill="url(#glow_card_clasher_suite)"/>
+    <rect x="1.5" y="1.5" width="577" height="3.5" fill="url(#acc_card_clasher_suite)"/>
+  </g>
+  <rect x="1.5" y="1.5" width="577" height="187" rx="16" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Metadata Row -->
+  <g transform="translate(28, 22)">
+    <rect width="184" height="24" rx="12" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="91.8" y="15.8" text-anchor="middle" fill="#10B981" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">ECONOMY &amp; WORLD SUITE</text>
+  </g>
+
+  <g transform="translate(552, 34)">
+    <circle cx="-40.8" cy="-4" r="4.5" fill="#F59E0B"/>
+    <text x="0" y="0" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Java</text>
+  </g>
+
+  <!-- Title & Description -->
+  <text x="28" y="76" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">ClasherCity &amp; ClasherBid</text>
+  <text x="28" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Protected city plots, tournaments &amp; judge leaderboards</text>
+  <text x="28" y="123" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">+ anti-sniping Vault auction house with crash-safe state.</text>
+
+  <!-- Tech Pills -->
+  <g transform="translate(28, 142)"><rect width="78" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="39.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Java 25</text></g><g transform="translate(114, 142)"><rect width="70" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="35.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">SQLite</text></g><g transform="translate(192, 142)"><rect width="62" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="31.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Vault</text></g><g transform="translate(262, 142)"><rect width="62" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="31.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Maven</text></g><g transform="translate(332, 142)"><rect width="62" height="24" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/><text x="31.0" y="15.8" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">CI</text></g>
+</svg>
