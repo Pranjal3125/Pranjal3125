@@ -1,0 +1,49 @@
+name: Interactive Neon Tic-Tac-Toe Bot
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  play-turn:
+    if: startsWith(github.event.issue.title, 'game:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Process move
+        id: game
+        env:
+          TITLE: ${{ github.event.issue.title }}
+          PLAYER: ${{ github.event.issue.user.login }}
+        run: |
+          if [[ "$TITLE" == "game:reset" ]]; then
+            RESULT=$(python scripts/play_game.py --reset --player "$PLAYER")
+          elif [[ "$TITLE" =~ ^game:move:([1-9])$ ]]; then
+            CELL="${BASH_REMATCH[1]}"
+            RESULT=$(python scripts/play_game.py --move "$CELL" --player "$PLAYER")
+          else
+            RESULT="Unknown command. Click any glowing cell (1-9) on my profile README to play!"
+          fi
+          echo "result=$RESULT" >> "$GITHUB_OUTPUT"
+      - name: Commit updated board
+        run: |
+          git config user.name "Pranjal3125 Neon AI"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md game_state.json
+          git diff --cached --quiet || git commit -m "game: move by @${{ github.event.issue.user.login }}"
+          git push
+      - name: Reply and close issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUM: ${{ github.event.issue.number }}
+          RESULT: ${{ steps.game.outputs.result }}
+        run: |
+          gh issue comment "$ISSUE_NUM" --body "$RESULT — Check the updated board at https://github.com/Pranjal3125 ⚡"
+          gh issue close "$ISSUE_NUM"
