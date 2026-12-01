@@ -1,0 +1,29 @@
+name: Update Cyberpunk 3D Skyline & Snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-visuals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate 3D Isometric Skyline & Cyberpunk Snake
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_profile_visuals.py --user Pranjal3125
+      - name: Commit updated visuals
+        run: |
+          git config user.name "Pranjal3125 Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contrib-3d-cyberpunk.svg assets/contrib-snake-cyberpunk.svg
+          git diff --cached --quiet || git commit -m "chore: refresh 3D skyline and cyberpunk contribution snake"
+          git push
