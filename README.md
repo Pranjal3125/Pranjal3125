@@ -81,13 +81,13 @@
 
 <br />
 
-  <a href="https://github.com/Pranjal3125/Pranjal3125/issues/new?title=game%3Amove%3A1&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+X+on+cell+1!"><img src="./assets/tile-1.svg" width="64" alt="Play 1" /></a> &nbsp; <a href="https://github.com/Pranjal3125/Pranjal3125/issues/new?title=game%3Amove%3A2&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+X+on+cell+2!"><img src="./assets/tile-2.svg" width="64" alt="Play 2" /></a> &nbsp; <a href="https://github.com/Pranjal3125/Pranjal3125/issues/new?title=game%3Amove%3A3&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+X+on+cell+3!"><img src="./assets/tile-3.svg" width="64" alt="Play 3" /></a> <br />
+  <img src="./assets/tile-x.svg" width="64" alt="X" /> &nbsp; <a href="https://github.com/Pranjal3125/Pranjal3125/issues/new?title=game%3Amove%3A2&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+X+on+cell+2!"><img src="./assets/tile-2.svg" width="64" alt="Play 2" /></a> &nbsp; <img src="./assets/tile-o.svg" width="64" alt="O" /> <br />
   <a href="https://github.com/Pranjal3125/Pranjal3125/issues/new?title=game%3Amove%3A4&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+X+on+cell+4!"><img src="./assets/tile-4.svg" width="64" alt="Play 4" /></a> &nbsp; <img src="./assets/tile-x.svg" width="64" alt="X" /> &nbsp; <a href="https://github.com/Pranjal3125/Pranjal3125/issues/new?title=game%3Amove%3A6&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+X+on+cell+6!"><img src="./assets/tile-6.svg" width="64" alt="Play 6" /></a> <br />
   <a href="https://github.com/Pranjal3125/Pranjal3125/issues/new?title=game%3Amove%3A7&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+X+on+cell+7!"><img src="./assets/tile-7.svg" width="64" alt="Play 7" /></a> &nbsp; <a href="https://github.com/Pranjal3125/Pranjal3125/issues/new?title=game%3Amove%3A8&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+X+on+cell+8!"><img src="./assets/tile-8.svg" width="64" alt="Play 8" /></a> &nbsp; <img src="./assets/tile-o.svg" width="64" alt="O" /> <br />
 
 <br />
 
-> ⚡ @Pranjal3125 played **X** on cell `#5` → AI countered **O** on `#9`. Your move!
+> ⚡ @Pranjal3125 played **X** on cell `#1` → AI countered **O** on `#3`. Your move!
 
 ![Visitors](https://img.shields.io/badge/Visitors%20(X)-0-00F0FF?style=flat-square&labelColor=090D18) ![Draws](https://img.shields.io/badge/Draws-0-A855F7?style=flat-square&labelColor=090D18) ![Neon AI](https://img.shields.io/badge/Neon%20AI%20(O)-0-FF2E97?style=flat-square&labelColor=090D18) [![Reset Board](https://img.shields.io/badge/↻%20Reset%20Board-Click%20Here-111827?style=flat-square&logo=github)](https://github.com/Pranjal3125/Pranjal3125/issues/new?title=game%3Areset&body=Click+%22Submit+new+issue%22+to+reset+the+Neon+Tic-Tac-Toe+board!)
 
