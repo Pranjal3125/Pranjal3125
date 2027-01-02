@@ -11,6 +11,7 @@
 <br />
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Pranjal3125&style=for-the-badge&color=FF2E97&label=VIEWS&labelColor=090D18)](https://github.com/Pranjal3125)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-pranjal3125.github.io-2BFF9C?style=for-the-badge&logo=threedotjs&logoColor=2BFF9C&labelColor=090D18)](https://pranjal3125.github.io/)
 [![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-Web%20Panel-00F0FF?style=for-the-badge&logo=vercel&logoColor=090D18&labelColor=090D18)](https://pranjal3125.github.io/Web-Panel-Control/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pranjal%20Singh-A855F7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=090D18)](https://www.linkedin.com/in/pranjal-singh-aba950321/)
 [![Email](https://img.shields.io/badge/Email-Ping%20Me-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=090D18)](mailto:pranjalsingh706@gmail.com)
